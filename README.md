@@ -2,7 +2,7 @@
 <p align="center">
   <a href="https://maximogl.site">
     <img
-      src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Maximo%20Galvez%20Landers&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60&animation=fadeIn"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:2B2D31,100:FFC93C&height=220&section=header&text=Maximo%20Galvez%20Landers&fontSize=52&fontColor=D9DADC&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60&animation=fadeIn"
       alt="Banner"
     />
   </a>
@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://maximogl.site">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=Construyo+apps+que+resuelven+problemas+reales;Pagos+%C2%B7+Compliance+%C2%B7+Acceso+a+eventos;Next.js+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+PostgreSQL;Shipping+%3E+Showing+%E2%80%94+apps+corriendo+en+producci%C3%B3n"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=FFC93C&center=true&vCenter=true&width=720&lines=Construyo+apps+que+resuelven+problemas+reales;Pagos+%C2%B7+Compliance+%C2%B7+Acceso+a+eventos;Next.js+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+PostgreSQL;Shipping+%3E+Showing+%E2%80%94+apps+corriendo+en+producci%C3%B3n"
       alt="Typing SVG"
     />
   </a>
@@ -29,11 +29,11 @@
 
 <!-- BADGES DE PRESENTACIÓN ────────────────────────────────────── -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Tucum%C3%A1n%2C%20Argentina-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/Remoto%20%2F%20Freelance-2ea043?style=for-the-badge&logo=icloud&logoColor=white" alt="Remoto" />
-  <img src="https://img.shields.io/badge/Ingl%C3%A9s%20B2%20%C2%B7%20EF%20SET-8957e5?style=for-the-badge&logo=duolingo&logoColor=white" alt="Inglés B2" />
-  <img src="https://img.shields.io/badge/Respuesta%20%3C24h-f59e0b?style=for-the-badge&logo=maildotru&logoColor=white" alt="Respuesta < 24h" />
-  <img src="https://komarev.com/ghpvc/?username=MGalvezLanders&label=Visitas&color=58a6ff&style=for-the-badge" alt="Visitas" />
+  <img src="https://img.shields.io/badge/Tucum%C3%A1n%2C%20Argentina-2B2D31?style=for-the-badge&logo=googlemaps&logoColor=FFC93C" alt="Ubicación" />
+  <img src="https://img.shields.io/badge/Remoto%20%2F%20Freelance-2B2D31?style=for-the-badge&logo=icloud&logoColor=FFC93C" alt="Remoto" />
+  <img src="https://img.shields.io/badge/Ingl%C3%A9s%20B2%20%C2%B7%20EF%20SET-2B2D31?style=for-the-badge&logo=duolingo&logoColor=FFC93C" alt="Inglés B2" />
+  <img src="https://img.shields.io/badge/Respuesta%20%3C24h-2B2D31?style=for-the-badge&logo=maildotru&logoColor=FFC93C" alt="Respuesta < 24h" />
+  <img src="https://komarev.com/ghpvc/?username=MGalvezLanders&label=Visitas&color=FFC93C&style=for-the-badge" alt="Visitas" />
 </p>
 
 <br />
@@ -138,7 +138,7 @@
         <img src="https://img.shields.io/badge/-Supabase-3ECF8E?logo=supabase&logoColor=white" />
         <img src="https://img.shields.io/badge/-Resend-000?logo=resend&logoColor=white" />
       </td>
-      <td align="center"><a href="https://fiestatrc.online/"><img src="https://img.shields.io/badge/Ver-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
+      <td align="center"><a href="https://fiestatrc.online/"><img src="https://img.shields.io/badge/Ver-FFC93C?style=for-the-badge&logo=vercel&logoColor=2B2D31" /></a></td>
     </tr>
     <tr>
       <td><b>💳 Aportes Club</b><br /><sub>Cliente real</sub></td>
@@ -149,7 +149,7 @@
         <img src="https://img.shields.io/badge/-Supabase-3ECF8E?logo=supabase&logoColor=white" />
         <img src="https://img.shields.io/badge/-Vercel-000?logo=vercel&logoColor=white" />
       </td>
-      <td align="center"><a href="https://aporte-trc.vercel.app/"><img src="https://img.shields.io/badge/Ver-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
+      <td align="center"><a href="https://aporte-trc.vercel.app/"><img src="https://img.shields.io/badge/Ver-FFC93C?style=for-the-badge&logo=vercel&logoColor=2B2D31" /></a></td>
     </tr>
     <tr>
       <td><b>🏢 Intranet de Compliance</b><br /><sub>Corporativo · privado</sub></td>
@@ -171,7 +171,7 @@
         <img src="https://img.shields.io/badge/-Postgres-316192?logo=postgresql&logoColor=white" />
         <img src="https://img.shields.io/badge/-AWS%20SES-232F3E?logo=amazon-aws&logoColor=white" />
       </td>
-      <td align="center"><a href="https://latam-pay-frontend.vercel.app"><img src="https://img.shields.io/badge/Ver-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
+      <td align="center"><a href="https://latam-pay-frontend.vercel.app"><img src="https://img.shields.io/badge/Ver-FFC93C?style=for-the-badge&logo=vercel&logoColor=2B2D31" /></a></td>
     </tr>
     <tr>
       <td><b>🧉 La Gauchada Mates</b></td>
@@ -180,14 +180,14 @@
         <img src="https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black" />
       </td>
-      <td align="center"><a href="https://proyecto-m5-maximo-galvez-landers.vercel.app"><img src="https://img.shields.io/badge/Ver-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
+      <td align="center"><a href="https://proyecto-m5-maximo-galvez-landers.vercel.app"><img src="https://img.shields.io/badge/Ver-FFC93C?style=for-the-badge&logo=vercel&logoColor=2B2D31" /></a></td>
     </tr>
   </tbody>
 </table>
 
 <p align="center">
   <a href="https://maximogl.site">
-    <img src="https://img.shields.io/badge/Ver%20portfolio%20completo%20%E2%86%92%20maximogl.site-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Ver%20portfolio%20completo%20%E2%86%92%20maximogl.site-FFC93C?style=for-the-badge&logo=vercel&logoColor=2B2D31" />
   </a>
 </p>
 
@@ -197,16 +197,16 @@
 ## 04 / Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MGalvezLanders&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MGalvezLanders&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MGalvezLanders&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=2B2D31&title_color=FFC93C&icon_color=FFC93C&text_color=D9DADC" alt="Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MGalvezLanders&layout=compact&hide_border=true&langs_count=8&bg_color=2B2D31&title_color=FFC93C&text_color=D9DADC" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MGalvezLanders&theme=tokyonight&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=MGalvezLanders&hide_border=true&background=2B2D31&stroke=FFC93C&ring=FFC93C&fire=FFC93C&currStreakLabel=FFC93C&sideLabels=D9DADC&currStreakNum=D9DADC&dates=9B9D9F&sideNums=D9DADC" alt="Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MGalvezLanders&theme=tokyo-night&hide_border=true&area=true&radius=8" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MGalvezLanders&hide_border=true&area=true&radius=8&bg_color=2B2D31&color=FFC93C&line=FFC93C&point=D9DADC&title_color=FFC93C" alt="Activity Graph" />
 </p>
 
 <p align="center">
@@ -224,16 +224,16 @@
 
 <p align="center">
   <a href="https://maximogl.site">
-    <img src="https://img.shields.io/badge/Contratame%20%E2%86%92-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Contratame" />
+    <img src="https://img.shields.io/badge/Contratame%20%E2%86%92-FFC93C?style=for-the-badge&logo=vercel&logoColor=2B2D31" alt="Contratame" />
   </a>
   <a href="mailto:galvezlandersmaximo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-2B2D31?style=for-the-badge&logo=gmail&logoColor=FFC93C" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/maximo-galvez-landers-2487352b8">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-2B2D31?style=for-the-badge&logo=linkedin&logoColor=FFC93C" alt="LinkedIn" />
   </a>
   <a href="https://github.com/MGalvezLanders">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-2B2D31?style=for-the-badge&logo=github&logoColor=FFC93C" alt="GitHub" />
   </a>
 </p>
 
@@ -247,5 +247,5 @@
 
 <!-- FOOTER ────────────────────────────────────────────────────── -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC93C,100:2B2D31&height=120&section=footer" alt="Footer" />
 </p>
