@@ -1,8 +1,8 @@
 <!-- BANNER ANIMADO ───────────────────────────────────────────── -->
 <p align="center">
-  <a href="https://github.com/MGalvezLanders">
+  <a href="https://maximogl.site">
     <img
-      src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Maximo%20Galvez%20Landers&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Full%20Stack&descSize=20&descAlignY=60&animation=fadeIn"
+      src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Maximo%20Galvez%20Landers&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60&animation=fadeIn"
       alt="Banner"
     />
   </a>
@@ -10,39 +10,50 @@
 
 <!-- TYPING SVG ────────────────────────────────────────────────── -->
 <p align="center">
-  <a href="https://github.com/MGalvezLanders">
+  <a href="https://maximogl.site">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Desarrollador+Full+Stack;React+%C2%B7+TypeScript+%C2%B7+Node.js;Construyo+soluciones+web+escalables;Ingl%C3%A9s+B1+%C2%B7+Disponible+para+remoto"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=Construyo+apps+que+resuelven+problemas+reales;Pagos+%C2%B7+Compliance+%C2%B7+Acceso+a+eventos;Next.js+%C2%B7+TypeScript+%C2%B7+NestJS+%C2%B7+PostgreSQL;Shipping+%3E+Showing+%E2%80%94+apps+corriendo+en+producci%C3%B3n"
       alt="Typing SVG"
     />
   </a>
 </p>
 
+<!-- NAV (estilo portfolio) ────────────────────────────────────── -->
+<p align="center">
+  <a href="#01--sobre-mí">01 / Sobre mí</a> &nbsp;·&nbsp;
+  <a href="#02--capacidades">02 / Capacidades</a> &nbsp;·&nbsp;
+  <a href="#03--trabajo">03 / Trabajo</a> &nbsp;·&nbsp;
+  <a href="#04--stats">04 / Stats</a> &nbsp;·&nbsp;
+  <a href="#05--contacto">05 / Contacto</a>
+</p>
+
 <!-- BADGES DE PRESENTACIÓN ────────────────────────────────────── -->
 <p align="center">
   <img src="https://img.shields.io/badge/Tucum%C3%A1n%2C%20Argentina-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/Disponible%20para%20remoto-2ea043?style=for-the-badge&logo=icloud&logoColor=white" alt="Remoto" />
-  <img src="https://img.shields.io/badge/Ingl%C3%A9s%20B1-8957e5?style=for-the-badge&logo=duolingo&logoColor=white" alt="Inglés B1" />
+  <img src="https://img.shields.io/badge/Remoto%20%2F%20Freelance-2ea043?style=for-the-badge&logo=icloud&logoColor=white" alt="Remoto" />
+  <img src="https://img.shields.io/badge/Ingl%C3%A9s%20B2%20%C2%B7%20EF%20SET-8957e5?style=for-the-badge&logo=duolingo&logoColor=white" alt="Inglés B2" />
+  <img src="https://img.shields.io/badge/Respuesta%20%3C24h-f59e0b?style=for-the-badge&logo=maildotru&logoColor=white" alt="Respuesta < 24h" />
   <img src="https://komarev.com/ghpvc/?username=MGalvezLanders&label=Visitas&color=58a6ff&style=for-the-badge" alt="Visitas" />
 </p>
 
 <br />
 
-<!-- SOBRE MÍ ──────────────────────────────────────────────────── -->
-## 🧭 Sobre mí
+<!-- 01 / SOBRE MÍ ─────────────────────────────────────────────── -->
+## 01 / Sobre mí
 
 <p align="center">
-  Soy <b>Desarrollador Full Stack</b> formado en <b>Henry Bootcamp</b> (+800 hs).<br />
-  En <b>5 meses</b> pasé de cero a publicar <b>5 proyectos funcionales en producción</b>.<br />
-  Vengo del <b>alto rendimiento deportivo</b> — rugby, programa <b>PLADAR</b> de la Unión Argentina de Rugby —<br />
-  así que aporto <b>disciplina, trabajo en equipo bajo presión y mejora continua</b> al código.<br /><br />
-  🎯 <b>Busco mi primera oportunidad como developer.</b>
+  <b>Full Stack Developer</b> en Tucumán, Argentina.<br />
+  Construyo aplicaciones que resuelven problemas reales — <b>pagos, compliance, acceso a eventos</b> —<br />
+  y las dejo <b>corriendo en producción</b> para clientes reales.<br /><br />
+  Vengo del <b>alto rendimiento deportivo</b> (rugby, programa <b>PLADAR</b> de la UAR),<br />
+  así que aporto <b>disciplina, trabajo en equipo bajo presión y foco en resultados</b> al código.<br /><br />
+  🎯 <b>Shipping &gt; Showing.</b> &nbsp;·&nbsp; 🌐 <a href="https://maximogl.site"><b>maximogl.site</b></a>
 </p>
 
 <br />
 
-<!-- STACK TECNOLÓGICO ────────────────────────────────────────── -->
-## 🛠️ Stack tecnológico
+<!-- 02 / CAPACIDADES ──────────────────────────────────────────── -->
+## 02 / Capacidades
 
 <table align="center">
   <tr>
@@ -52,10 +63,9 @@
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
       <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+      <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" />
       <img src="https://img.shields.io/badge/Webflow-146EF5?style=for-the-badge&logo=webflow&logoColor=white" />
     </td>
   </tr>
@@ -68,27 +78,29 @@
       <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
       <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+      <img src="https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white" />
     </td>
   </tr>
   <tr>
-    <td align="right"><b>Bases de datos</b></td>
+    <td align="right"><b>Datos</b></td>
     <td align="left">
       <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
       <img src="https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white" />
-      <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+      <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td align="right"><b>Cloud & DevOps</b></td>
     <td align="left">
       <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS%20S3-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS%20SES-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
       <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
       <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
+      <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" />
       <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
     </td>
   </tr>
@@ -104,64 +116,85 @@
 
 <br />
 
-<!-- PROYECTOS ─────────────────────────────────────────────────── -->
-## 🚀 Proyectos destacados
+<!-- 03 / TRABAJO ──────────────────────────────────────────────── -->
+## 03 / Trabajo
 
 <table align="center">
   <thead>
     <tr>
       <th>Proyecto</th>
       <th>Descripción</th>
-      <th>Tecnologías</th>
-      <th>Demo</th>
+      <th>Stack</th>
+      <th>Live</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><b>💸 LatamPay</b><br /><sub>Proyecto final</sub></td>
-      <td>Billetera digital multi-moneda con autenticación, envíos y notificaciones por mail.</td>
+      <td><b>🎟️ Fiesta TRC</b><br /><sub>Cliente real</sub></td>
+      <td>Plataforma de ticketing con <b>MercadoPago</b>, generación de QR, scanner en tiempo real y panel admin.</td>
       <td>
-        <img src="https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/-Next.js-000?logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/-TS-3178C6?logo=typescript&logoColor=white" /><br />
-        <img src="https://img.shields.io/badge/-Express-000?logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/-Postgres-316192?logo=postgresql&logoColor=white" /><br />
-        <img src="https://img.shields.io/badge/-AWS%20SES-232F3E?logo=amazon-aws&logoColor=white" />
-        <img src="https://img.shields.io/badge/-Gemini%20API-4285F4?logo=google&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Supabase-3ECF8E?logo=supabase&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Resend-000?logo=resend&logoColor=white" />
       </td>
-      <td align="center"><a href="https://latam-pay-frontend.vercel.app"><img src="https://img.shields.io/badge/Ver%20demo-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
+      <td align="center"><a href="https://fiestatrc.online/"><img src="https://img.shields.io/badge/Ver-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
     </tr>
     <tr>
-      <td><b>🛒 La Gauchada</b></td>
-      <td>E-commerce full stack con autenticación, carrito y storage de imágenes en S3.</td>
+      <td><b>💳 Aportes Club</b><br /><sub>Cliente real</sub></td>
+      <td>Aportes por transferencia: QR + mail automático, archivado y resúmenes diarios vía <b>Vercel Cron</b>.</td>
+      <td>
+        <img src="https://img.shields.io/badge/-Next.js-000?logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/-TS-3178C6?logo=typescript&logoColor=white" /><br />
+        <img src="https://img.shields.io/badge/-Supabase-3ECF8E?logo=supabase&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Vercel-000?logo=vercel&logoColor=white" />
+      </td>
+      <td align="center"><a href="https://aporte-trc.vercel.app/"><img src="https://img.shields.io/badge/Ver-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
+    </tr>
+    <tr>
+      <td><b>🏢 Intranet de Compliance</b><br /><sub>Corporativo · privado</sub></td>
+      <td>Plataforma con <b>SSO/Auth0</b>, RBAC, LMS, políticas versionadas y canal anónimo de denuncias.</td>
+      <td>
+        <img src="https://img.shields.io/badge/-NestJS-E0234E?logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Next.js-000?logo=nextdotjs&logoColor=white" /><br />
+        <img src="https://img.shields.io/badge/-Postgres-316192?logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Auth0-EB5424?logo=auth0&logoColor=white" />
+      </td>
+      <td align="center"><img src="https://img.shields.io/badge/Privado-6e7681?style=for-the-badge&logo=lock&logoColor=white" /></td>
+    </tr>
+    <tr>
+      <td><b>💸 LatamPay</b></td>
+      <td>Billetera digital multi-moneda (ARS/COP/VES) con cotizaciones en tiempo real y chatbot <b>Gemini</b>.</td>
       <td>
         <img src="https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black" /><br />
-        <img src="https://img.shields.io/badge/-AWS%20S3-232F3E?logo=amazon-aws&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Express-000?logo=express&logoColor=white" /><br />
+        <img src="https://img.shields.io/badge/-Postgres-316192?logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/-AWS%20SES-232F3E?logo=amazon-aws&logoColor=white" />
       </td>
-      <td align="center"><a href="https://proyecto-m5-maximo-galvez-landers.vercel.app"><img src="https://img.shields.io/badge/Ver%20demo-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
+      <td align="center"><a href="https://latam-pay-frontend.vercel.app"><img src="https://img.shields.io/badge/Ver-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
     </tr>
     <tr>
-      <td><b>✅ ListARG</b></td>
-      <td>App de gestión de tareas con TypeScript estricto, foco en tipado y DX.</td>
+      <td><b>🧉 La Gauchada Mates</b></td>
+      <td>E-commerce full stack con auth, carrito y storage de imágenes en <b>AWS S3</b>.</td>
       <td>
-        <img src="https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/-Vite-646CFF?logo=vite&logoColor=white" />
+        <img src="https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black" />
       </td>
-      <td align="center"><a href="https://proyecto-m4-maximo-galvez-landers.vercel.app"><img src="https://img.shields.io/badge/Ver%20demo-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
+      <td align="center"><a href="https://proyecto-m5-maximo-galvez-landers.vercel.app"><img src="https://img.shields.io/badge/Ver-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" /></a></td>
     </tr>
   </tbody>
 </table>
 
 <p align="center">
-  <a href="https://m-galvez-landers.vercel.app/">
-    <img src="https://img.shields.io/badge/Ver%20todos%20los%20proyectos%20en%20mi%20portfolio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" />
+  <a href="https://maximogl.site">
+    <img src="https://img.shields.io/badge/Ver%20portfolio%20completo%20%E2%86%92%20maximogl.site-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 
 <br />
 
-<!-- STATS ─────────────────────────────────────────────────────── -->
-## 📊 Stats de GitHub
+<!-- 04 / STATS ────────────────────────────────────────────────── -->
+## 04 / Stats
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=MGalvezLanders&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Stats" />
@@ -176,11 +209,6 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MGalvezLanders&theme=tokyo-night&hide_border=true&area=true&radius=8" alt="Activity Graph" />
 </p>
 
-<br />
-
-<!-- SNAKE ─────────────────────────────────────────────────────── -->
-## 🐍 Mis contribuciones
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MGalvezLanders/MGalvezLanders/output/github-contribution-grid-snake-dark.svg?v=2" />
@@ -191,18 +219,18 @@
 
 <br />
 
-<!-- CONTACTO ─────────────────────────────────────────────────── -->
-## 📬 Contacto
+<!-- 05 / CONTACTO ─────────────────────────────────────────────── -->
+## 05 / Contacto
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maximo-galvez-landers">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://m-galvez-landers.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://maximogl.site">
+    <img src="https://img.shields.io/badge/Contratame%20%E2%86%92-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Contratame" />
   </a>
   <a href="mailto:galvezlandersmaximo@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/maximo-galvez-landers-2487352b8">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/MGalvezLanders">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -210,7 +238,11 @@
 </p>
 
 <p align="center">
-  <i>¿Buscás un developer con ganas, disciplina y resultados? Mandame un mensaje. 🤝</i>
+  <sub>📍 Tucumán, Argentina &nbsp;·&nbsp; 📞 +54 381 587-1791 &nbsp;·&nbsp; ⏱️ Respuesta &lt; 24h</sub>
+</p>
+
+<p align="center">
+  <i>Shipping &gt; Showing. Si necesitás algo <b>en producción</b>, hablemos. 🤝</i>
 </p>
 
 <!-- FOOTER ────────────────────────────────────────────────────── -->
